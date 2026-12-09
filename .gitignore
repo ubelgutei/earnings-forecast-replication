@@ -1,0 +1,16 @@
+# Data: the licensed raw files and the intermediate files built from them
+data/
+*.parquet
+*.xlsx
+
+# Results written by run.R
+output/
+
+# Local R and RStudio settings
+.Rproj.user/
+*.Rproj
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Rprofile
